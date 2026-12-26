@@ -1,0 +1,15 @@
+{
+  "name": "massicloud",
+  "description": "MassiCloud's plugin for Claude Code.",
+  "owner": {
+    "name": "MassiCloud",
+    "email": "support@massidigits.com"
+  },
+  "plugins": [
+    {
+      "name": "massicloud",
+      "source": "./plugins/massicloud",
+      "description": "Work on your MassiCloud projects from Claude Code: databases, tables, logs, backups and the SDK."
+    }
+  ]
+}

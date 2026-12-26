@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "massicloud": { "type": "http", "url": "https://api.massicloud.work/mcp" }
+  }
+}

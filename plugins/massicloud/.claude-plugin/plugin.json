@@ -1,0 +1,20 @@
+{
+  "name": "massicloud",
+  "displayName": "MassiCloud",
+  "version": "1.0.0",
+  "description": "Work on your MassiCloud projects from Claude Code: databases, tables, logs, backups and the SDK.",
+  "author": {
+    "name": "MassiCloud",
+    "email": "support@massidigits.com"
+  },
+  "homepage": "https://docs.massicloud.work/concepts/ai-tools/",
+  "keywords": [
+    "massicloud",
+    "postgres",
+    "database",
+    "backend",
+    "algeria"
+  ],
+  "license": "MIT",
+  "privacyPolicyUrl": "https://massicloud.work/en/privacy"
+}
