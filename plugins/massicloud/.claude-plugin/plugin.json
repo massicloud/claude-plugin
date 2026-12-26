@@ -1,7 +1,7 @@
 {
   "name": "massicloud",
   "displayName": "MassiCloud",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Work on your MassiCloud projects from Claude Code: databases, tables, logs, backups and the SDK.",
   "author": {
     "name": "MassiCloud",
